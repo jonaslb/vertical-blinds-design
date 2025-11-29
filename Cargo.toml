@@ -1,0 +1,15 @@
+[package]
+name = "vertical-blind-design"
+version = "0.1.0"
+edition = "2021"
+authors = ["Jonas <you@example.com>"]
+description = "Minimal Rust/WASM SPA experiment for designing vertical blinds"
+license = "MIT OR Apache-2.0"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+wasm-bindgen = "0.2"
+web-sys = "0.3.83"
+yew = { version = "0.21", features = ["csr"] }
