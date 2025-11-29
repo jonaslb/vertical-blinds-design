@@ -89,11 +89,33 @@
       gap: 14px;
     }
 
+    .inputs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
     .field {
       background: #0f141d;
       border: 1px solid var(--lines);
       border-radius: 12px;
       padding: 12px;
+    }
+
+    .field input[type="number"] {
+      width: 100%;
+      background: #0b1018;
+      border: 1px solid var(--lines);
+      color: #e6f5ff;
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    .hint {
+      margin-top: 6px;
+      color: #7f92a8;
+      font-size: 12px;
     }
 
     .field label {
@@ -123,6 +145,83 @@
     .value {
       color: #e6f5ff;
       font-weight: 600;
+    }
+
+    .errors {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .error {
+      background: rgba(247, 124, 124, 0.12);
+      border: 1px solid rgba(247, 124, 124, 0.4);
+      color: #ffd8d8;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+
+    .status {
+      background: #0f141d;
+      border: 1px solid var(--lines);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .status-headline {
+      font-weight: 700;
+      color: #e9f6ff;
+      margin-bottom: 4px;
+    }
+
+    .status-detail {
+      color: #9fb4cc;
+      font-size: 13px;
+    }
+
+    .bar {
+      margin-top: 14px;
+    }
+
+    .track {
+      position: relative;
+      height: 120px;
+      background: #0b1018;
+      border: 1px dashed var(--lines);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .stripe {
+      position: absolute;
+      top: 18px;
+      bottom: 18px;
+      background: linear-gradient(180deg, rgba(142, 241, 199, 0.7), rgba(142, 241, 199, 0.25));
+      border: 1px solid rgba(142, 241, 199, 0.6);
+      border-radius: 8px;
+      box-shadow: 0 6px 16px rgba(142, 241, 199, 0.25);
+    }
+
+    .legend {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 6px;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 10px;
+      color: #7f92a8;
+      font-size: 12px;
+      pointer-events: none;
+    }
+
+    .legend-note {
+      margin-top: 8px;
+      color: #9fb4cc;
+      font-size: 12px;
     }
 
     .colors {
